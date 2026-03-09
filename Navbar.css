@@ -1,0 +1,22 @@
+.custom-navbar {
+  padding: 18px 0;
+  transition: 0.3s;
+  background-color:  #f8f5f0;
+}
+
+.brand img {
+  width: 150px;
+  height: 40px;
+}
+
+.nav-link {
+  color: black !important;
+  margin-left: 18px;
+  letter-spacing: 1px;
+  font-size: 14px;
+
+}
+
+.nav-link:hover {
+  color: gray !important;
+}
